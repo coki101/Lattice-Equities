@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: lattice-auction-study
+    name: lattice-equities
     runtime: static
     branch: main
     buildCommand: npm install && npm test && npm run build
