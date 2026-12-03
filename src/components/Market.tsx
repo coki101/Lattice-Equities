@@ -1,3 +1,4 @@
+import {ContractAddress} from "./ContractAddress";
 import {useEffect,useState} from "react";
 import {hourClock,countdown} from "../lib/model.mjs";
 export function useClock(){
@@ -7,7 +8,7 @@ export function useClock(){
 }
 export function MarketTicker(){
   const clock=useClock();
-  return <div className="ticker mono"><span>TSLA <b>REFERENCE</b></span><span>NEW YORK <b>{clock.ny}</b></span><span>NEXT HOUR <b>{clock.next}</b> <em>in {countdown(clock.remaining)}</em></span><span>AUCTION <b>ILLUSTRATION</b></span></div>;
+  return <div className="ticker mono"><div className="ticker-market"><span>TSLA <b>REFERENCE</b></span><span>NEW YORK <b>{clock.ny}</b></span><span>NEXT HOUR <b>{clock.next}</b> <em>in {countdown(clock.remaining)}</em></span></div><ContractAddress/></div>;
 }
 export function AuctionClock(){
   const clock=useClock();
