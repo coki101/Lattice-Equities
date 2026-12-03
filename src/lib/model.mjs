@@ -32,3 +32,13 @@ export function validAddress(value){
 export function safeHttps(value){
   try{const u=new URL(value);return u.protocol==="https:"&&!u.username&&!u.password?u.href:"";}catch{return "";}
 }
+
+// Prevent a configured link from silently pointing to a different token or host.
+export function matchingPumpLink(value,mint){
+  if(!validAddress(mint))return "";
+  const href=safeHttps(value);
+  if(!href)return "";
+  const url=new URL(href);
+  if(url.origin!=="https://pump.fun"||url.pathname!=="/coin/"+mint)return "";
+  return url.href;
+}

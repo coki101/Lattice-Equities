@@ -1,4 +1,4 @@
-import { safeHttps, validAddress } from "./lib/model.mjs";
+import { safeHttps, validAddress, matchingPumpLink } from "./lib/model.mjs";
 type PublicConfig={token?:{name?:string;ticker?:string;contractAddress?:string};links?:{twitter?:string;github?:string;launchApp?:string;buy?:string}};
 declare global { interface Window { LATTICE_CONFIG?:PublicConfig } }
 const raw=window.LATTICE_CONFIG??{};
@@ -10,6 +10,6 @@ export const config={
   twitter:safeHttps(raw.links?.twitter??""),
   github:safeHttps(raw.links?.github??"")||"https://github.com/coki101/Lattice-Equities",
   launchApp:"https://latticeequities.com/app",
-  // Independent educational preview: do not activate a purchase under the reference project's identity.
-  buy:safeHttps(raw.links?.buy??"")
+  // Only link to the independently configured mint on the exact Pump.fun domain.
+  buy:matchingPumpLink(raw.links?.buy??"",address)
 };
