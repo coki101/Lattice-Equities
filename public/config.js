@@ -5,6 +5,6 @@ window.LATTICE_CONFIG = {
     twitter: "",
     github: "https://github.com/coki101/Lattice-Equities",
     launchApp: "https://latticeequities.com/app",
-    buy: ""
+    buy: "EkpPUGNNC3Z9YVDHYBsm19X1WVZxXo9QTpVdPYmapump"
   }
 };
