@@ -1,11 +1,11 @@
-# Lattice Equities — independent educational frontend
+# Batch Auction Study
 
-Independent visual study of sealed batch auctions, not affiliated with Lattice Equities or its developers. No token is issued or endorsed by the original protocol through this website. The replay and terminal are illustrations, not live blockchain transactions. The Launch app button opens the original external application.
+Independent educational reconstruction inspired by Lattice Equities. Not affiliated with or endorsed by the original protocol. This site cannot execute orders, and the sample chart, terminal and ciphertext are illustrative. No live market claims. The external Launch app opens the original site.
 
-## Local development
+## Run locally
 
-Node.js 22 recommended. Run `npm install`, `npm run dev`, `npm test`, `npm run build`. Edit `public/config.js` or run `npm run configure` to set public metadata. The token purchase control stays disabled in this independent preview. Do not publish third-party branding without authorization.
+Node 22 recommended. `npm install`, `npm run dev`, `npm test`, `npm run build`. Edit `public/config.js` or run `npm run configure` for public metadata. The independent preview intentionally disables Buy. A separately branded token site with verified mint and purchase destination is needed to enable purchase safely.
 
-## Hosting
+## Deployment
 
-Render Static Site: `npm install && npm run build`, publish `dist`.
+Render static site, build `npm install && npm test && npm run build`, publish `dist`. No server or secrets needed. Responsive design, GSAP ScrollTrigger pinned replay, SVG clock, local cascade. The original logo and fonts are not reused without verified permission.
